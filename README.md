@@ -1,6 +1,6 @@
 # Sales CRM
 
-A production-ready internal CRM system for sales teams, built with Next.js 14+ (App Router), TypeScript, and Supabase.
+A simple, open-source CRM dashboard for tracking sales and customer interactions. Built with Next.js 14+ (App Router), TypeScript, and Supabase.
 
 ## Features
 
@@ -240,7 +240,7 @@ Ensure these are set in your production environment:
 
 ## License
 
-Internal use only.
+This project is publicly licensed and open source. Feel free to use, modify, and distribute as needed.
 
 ## Support
 
